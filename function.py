@@ -18,11 +18,11 @@ def greet_person(name):
     # Print a personalized message.
     print("Hello", name)
 
-# Call the function with Ali.
-greet_person("Ali")
+# Call the function
+greet_person("Alex")
 
 # Call the function with Ahmed.
-greet_person("Ahmed")
+greet_person("Alina")
 
 
 # Create a function that adds two numbers.
